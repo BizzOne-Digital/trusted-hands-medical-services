@@ -18,7 +18,7 @@ export function HomeHero({ heading, text, primary, secondary, image, imageMobile
           <source media="(min-width: 1024px)" srcSet={desktop} sizes="60vw" />
           <source media="(max-width: 1023px)" srcSet={mobile} sizes="100vw" />
           {/* eslint-disable-next-line jsx-a11y/alt-text */}
-          <img {...rest} className="absolute inset-0 size-full object-cover object-[50%_12%] lg:object-[30%_center]" fetchPriority="high" />
+          <img {...rest} className="absolute inset-0 size-full object-cover object-[50%_12%] lg:object-[88%_center]" fetchPriority="high" />
         </picture>
         {/* desktop curved divider */}
         <svg className="absolute inset-y-0 -left-px hidden h-full w-40 lg:block xl:w-48" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">

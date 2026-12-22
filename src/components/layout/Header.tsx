@@ -47,10 +47,10 @@ export function Header({ name, logo, phone, tel }: { name: string; logo: string;
                 <Link
                   href={item.href}
                   aria-current={isActive(item.href) ? "page" : undefined}
-                  className={`group relative block rounded-lg px-4 py-2 text-[15px] font-semibold transition-colors ${isActive(item.href) ? "text-aqua-ink" : "text-charcoal hover:text-aqua-ink"}`}
+                  className={`group relative block rounded-lg px-3 py-2 text-[15px] whitespace-nowrap xl:px-4 font-semibold transition-colors ${isActive(item.href) ? "text-aqua-ink" : "text-charcoal hover:text-aqua-ink"}`}
                 >
                   {item.label}
-                  <span className={`absolute inset-x-4 -bottom-0.5 h-[3px] origin-left rounded-full bg-aqua transition-transform duration-300 ${isActive(item.href) ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} />
+                  <span className={`absolute inset-x-3 -bottom-0.5 xl:inset-x-4 h-[3px] origin-left rounded-full bg-aqua transition-transform duration-300 ${isActive(item.href) ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"}`} />
                 </Link>
               </li>
             ))}

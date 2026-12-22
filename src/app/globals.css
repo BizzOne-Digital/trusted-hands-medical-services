@@ -42,7 +42,7 @@
 
 @utility container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-6 lg:px-8; }
 @utility btn {
-  @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-6 text-[15px] font-semibold transition-[background-color,color,border-color,transform,box-shadow] duration-200 ease-out select-none disabled:cursor-not-allowed disabled:opacity-60 active:scale-[0.98];
+  @apply inline-flex min-h-12 items-center whitespace-nowrap justify-center gap-2 rounded-xl px-6 text-[15px] font-semibold transition-[background-color,color,border-color,transform,box-shadow] duration-200 ease-out select-none disabled:cursor-not-allowed disabled:opacity-60 active:scale-[0.98];
 }
 @utility btn-primary { @apply btn bg-aqua text-charcoal shadow-[0_6px_18px_-6px_rgb(0_189_184/0.6)] hover:bg-aqua-dark hover:text-white; }
 @utility btn-outline-light { @apply btn border-2 border-white/80 text-white hover:border-aqua hover:bg-aqua hover:text-charcoal; }
