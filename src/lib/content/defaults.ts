@@ -10,8 +10,8 @@ export const BUSINESS = {
 export const DEFAULT_SETTINGS = {
   businessName: BUSINESS.name,
   tagline: "Care. Connection. Confidence.",
-  logo: "/logo/logo.png",
-  logoDark: "/logo/logo-dark.png",
+  logo: "/logo/logo.svg",
+  logoDark: "/logo/logo-dark.svg",
   favicon: "",
   phone: BUSINESS.phone,
   email: BUSINESS.email,
