@@ -65,7 +65,7 @@ export default async function TestimonialsPage({ searchParams }: { searchParams:
           </Suspense>
         </div>
       </section>
-      <section id="share" className="scroll-mt-24 py-20 sm:py-24" aria-labelledby="share-heading">
+      <section id="share" className="scroll-mt-28 py-20 sm:py-24" aria-labelledby="share-heading">
         <div className="container-x grid gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <SectionHeading id="share-heading" eyebrow="Your feedback" title={pageStr(c, "formHeading")} text={pageStr(c, "formText")} />
           <Reveal className="card p-6 sm:p-9"><TestimonialForm services={services.map((s) => s.title)} /></Reveal>

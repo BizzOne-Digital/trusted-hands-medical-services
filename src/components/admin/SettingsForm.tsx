@@ -47,7 +47,7 @@ export function SettingsForm({ initial, email }: { initial: Settings; email: { c
         {txt("businessHours", "Business hours", { area: true, help: "Leave empty until official hours are confirmed. Shown in the footer when set." })}
       </> })}
       {Card({ title: "Branding", children: <>
-        <ImageUpload label="Logo (light backgrounds)" folder="misc" value={s.logo} onChange={(v) => set("logo", v)} help="Leave empty or keep /logo/logo.svg to use the built-in logo." />
+        <ImageUpload label="Logo (light backgrounds)" folder="misc" value={s.logo} onChange={(v) => set("logo", v)} help="Leave empty to use the standard client logo." />
         <ImageUpload label="Logo (dark backgrounds)" folder="misc" value={s.logoDark} onChange={(v) => set("logoDark", v)} />
         <ImageUpload label="Favicon (square PNG)" folder="misc" value={s.favicon} onChange={(v) => set("favicon", v)} />
         <ImageUpload label="Default social sharing image (1200×630)" folder="misc" value={s.ogImage} onChange={(v) => set("ogImage", v)} />

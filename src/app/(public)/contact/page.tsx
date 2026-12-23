@@ -38,7 +38,7 @@ export default async function ContactPage() {
         </div>
       </section>
 
-      <section id="request" className="scroll-mt-24 py-16 sm:py-20" aria-labelledby="request-heading">
+      <section id="request" className="scroll-mt-28 py-16 sm:py-20" aria-labelledby="request-heading">
         <div className="container-x grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <SectionHeading id="request-heading" eyebrow="Service request & quotes" title={pageStr(c, "formHeading")} text={pageStr(c, "formText")} />
@@ -55,7 +55,7 @@ export default async function ContactPage() {
         </div>
       </section>
 
-      <section id="book" className="scroll-mt-24 bg-mist py-16 sm:py-20" aria-labelledby="book-heading">
+      <section id="book" className="scroll-mt-28 bg-mist py-16 sm:py-20" aria-labelledby="book-heading">
         <div className="container-x grid gap-12 lg:grid-cols-[0.85fr_1.15fr]">
           <div>
             <SectionHeading id="book-heading" eyebrow="Online booking" title={pageStr(c, "bookingHeading")} text={pageStr(c, "bookingText")} />

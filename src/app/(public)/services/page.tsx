@@ -43,7 +43,7 @@ export default async function ServicesPage() {
         const pending = s.licensingStatus === "pending";
         const reverse = i % 2 === 1;
         return (
-          <section key={s.slug} id={s.slug} className={`scroll-mt-24 py-16 sm:py-24 ${i % 2 === 0 ? "bg-mist" : "bg-white"}`} aria-labelledby={`${s.slug}-title`}>
+          <section key={s.slug} id={s.slug} className={`scroll-mt-28 py-16 sm:py-24 ${i % 2 === 0 ? "bg-mist" : "bg-white"}`} aria-labelledby={`${s.slug}-title`}>
             <div className="container-x grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
               <Reveal className={reverse ? "lg:order-2" : ""}>
                 <div className="relative aspect-[4/3] overflow-hidden rounded-[1.6rem] shadow-(--shadow-lift)">

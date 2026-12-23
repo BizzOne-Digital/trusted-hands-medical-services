@@ -9,7 +9,7 @@ const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin
 
 export async function generateMetadata(): Promise<Metadata> {
   const s = await getSettings();
-  const favicon = s.favicon && s.favicon !== "/logo/favicon.svg" ? s.favicon : undefined;
+  const favicon = s.favicon && !s.favicon.startsWith("/logo/") ? s.favicon : undefined;
   return {
     metadataBase: new URL(siteUrl()),
     title: { default: s.seoTitle, template: `%s | ${s.businessName}` },

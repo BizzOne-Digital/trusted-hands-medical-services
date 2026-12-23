@@ -36,7 +36,7 @@ export function Header({ name, logo, phone, tel }: { name: string; logo: string;
   return (
     <header className={`sticky top-0 z-40 bg-white/95 backdrop-blur transition-shadow duration-300 ${scrolled ? "shadow-[0_6px_24px_-12px_rgb(16_23_25/0.25)]" : ""}`}>
       <a href="#main" className="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:rounded-lg focus:bg-charcoal focus:px-4 focus:py-2 focus:text-white">Skip to content</a>
-      <div className="container-x flex h-20 items-center justify-between gap-6 lg:h-[88px]">
+      <div className="container-x flex h-[84px] items-center justify-between gap-6 lg:h-[108px]">
         <Link href="/" className="shrink-0 rounded-lg" aria-label={`${name} home`}>
           <Logo name={name} src={logo} />
         </Link>
@@ -72,7 +72,7 @@ export function Header({ name, logo, phone, tel }: { name: string; logo: string;
       </div>
 
       {/* Mobile navigation */}
-      <div id="mobile-nav" className={`fixed inset-x-0 top-20 bottom-0 z-40 lg:hidden ${open ? "visible" : "invisible"}`} aria-hidden={!open}>
+      <div id="mobile-nav" className={`fixed inset-x-0 top-[84px] bottom-0 z-40 lg:hidden ${open ? "visible" : "invisible"}`} aria-hidden={!open}>
         <div className={`absolute inset-0 bg-charcoal/50 transition-opacity duration-300 ${open ? "opacity-100" : "opacity-0"}`} onClick={() => setOpen(false)} />
         <nav aria-label="Mobile" className={`relative max-h-full overflow-y-auto border-t border-mist bg-white px-5 pt-4 pb-8 shadow-xl transition-transform duration-300 ease-out ${open ? "translate-y-0" : "-translate-y-4"}`}>
           <ul className="flex flex-col">
